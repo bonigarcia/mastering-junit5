@@ -34,4 +34,5 @@ compileTestJava {
 dependencies {
     testImplementation("org.junit.jupiter:junit-jupiter:${junitJupiterVersion}")
     testImplementation("io.rest-assured:rest-assured:${restAssuredVersion}")
+    testImplementation("io.rest-assured:json-path-gpath:${restAssuredVersion}")
 }
